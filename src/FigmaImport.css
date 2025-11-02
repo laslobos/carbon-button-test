@@ -1,0 +1,276 @@
+/* FigmaImport.css - Styles to match the Figma design */
+
+.figma-imported-design {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background-color: white;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 110px 0 80px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 653px;
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  align-items: center;
+}
+
+.hero-title {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 42px;
+  line-height: 50px;
+  color: black;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.hero-description {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161616;
+  text-align: center;
+  margin: 0;
+}
+
+.hero-button {
+  min-width: 148px;
+  height: 48px;
+}
+
+/* Stats Section */
+.stats-section {
+  background-color: #ebefe7;
+  padding: 40px;
+  margin: 40px auto;
+  max-width: 1069px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.stats-heading {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.stats-heading h2 {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 28px;
+  line-height: 36px;
+  color: #161616;
+  margin: 0;
+  max-width: 731px;
+}
+
+.stats-numbers {
+  display: flex;
+  justify-content: space-between;
+  width: 820px;
+  max-width: 100%;
+}
+
+.stat-number {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+  color: #161616;
+  text-align: center;
+}
+
+.stats-grid {
+  margin-top: 2rem;
+}
+
+.stats-numbers {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats-descriptions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.stat-description {
+  width: 330px;
+  text-align: center;
+}
+
+.stat-description p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161616;
+  margin: 0;
+}
+
+/* Services Section */
+.services-section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.services-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #161616;
+}
+
+.services-header p {
+  font-size: 1.1rem;
+  color: #525252;
+}
+
+.services-grid {
+  margin-bottom: 2rem;
+}
+
+.services-grid .cds--css-grid-column {
+  display: flex;
+}
+
+.services-grid .service-tile {
+  flex: 1;
+}
+
+.services-row-2 {
+  margin-top: 10px;
+}
+
+/* Service Tiles */
+.service-tile {
+  background-color: #f4f4f4;
+  border: 1px solid #c6c6c6;
+  padding: 16px;
+  height: 132px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-tile-highlighted {
+  background-color: #e8e8e8;
+}
+
+.service-tile h3 {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #161616;
+  margin: 0 0 16px 0;
+}
+
+.service-tile p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #49454f;
+  letter-spacing: 0.5px;
+  margin: 0;
+  flex: 1;
+}
+
+.tile-icon {
+  position: absolute;
+  bottom: 8px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 3px;
+}
+
+.tile-icon svg {
+  color: #161616;
+}
+
+/* Header adjustments */
+.cds--header {
+  border-bottom: 1px solid #c6c6c6;
+}
+
+.cds--header__name {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.16px;
+  border-right: 1px solid #c6c6c6;
+  padding-right: 32px;
+  margin-right: 16px;
+}
+
+.cds--header__menu-item {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.16px;
+  color: #525252;
+  border-bottom: 1px solid #c6c6c6;
+}
+
+.cds--header__menu-item:first-child {
+  color: #161616;
+}
+
+/* Content spacing */
+.cds--content {
+  margin-top: 0;
+  padding: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1056px) {
+  .stats-numbers {
+    width: 100%;
+    justify-content: space-around;
+  }
+  
+  .stats-descriptions {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  
+  .services-header h2 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  
+  .stat-number {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
